@@ -1,8 +1,15 @@
+
 {
   "version": 2,
   "functions": {
     "api/[...path].js": {
       "includeFiles": "src/**"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/[...path]"
+    }
+  ]
 }
