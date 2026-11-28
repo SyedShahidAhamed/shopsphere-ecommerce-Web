@@ -43,7 +43,6 @@ app.use(
   cors({
     origin: (origin, cb) => {
       const allowed = [
-        'http://localhost:5173',
         'https://shopsphere-frontend-smoky.vercel.app',
         ...(process.env.CLIENT_URL || '')
           .split(',')
