@@ -1,0 +1,1 @@
+Place your ShopSphere UPI QR image in this folder and name it upi-qr.png. The checkout payment page loads it from /upi-qr.png. Use your actual merchant QR; do not commit private bank credentials or OTPs.
